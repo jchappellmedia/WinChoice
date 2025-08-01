@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josh Chappell's Video Portfolio - WinChoice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #162447 0%, #1f4068 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            color: #162447;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .video-item {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .video-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .footer {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .see-more-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #1f4068 0%, #162447 100%);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(22, 36, 71, 0.3);
+        }
+
+        .see-more-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(22, 36, 71, 0.4);
+            background: linear-gradient(135deg, #2a5078 0%, #1c2e57 100%);
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .video-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .video-item {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Josh Chappell's Video Portfolio</h1>
+            <div style="margin-top: 20px; padding: 20px; background: rgba(31, 64, 104, 0.1); border-radius: 10px; border-left: 4px solid #1f4068;">
+                <p style="color: #162447; font-size: 1rem; line-height: 1.6; margin: 0;">A collection of work curated for WinChoice that I've filmed and edited.</p>
+            </div>
+        </div>
+
+        <div class="video-grid">
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1106607124?h=3664562564&badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="WinChoice Intro">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1099054535?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Allen Land and Fire">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1106375315?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Baths4thebreve">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1004646002?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Video Sample">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1101683147?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Video Sample">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/396580594?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Video Sample">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="video-item">
+                <div class="video-wrapper">
+                    <iframe src="https://player.vimeo.com/video/1092230395?badge=0&autopause=0&player_id=0&app_id=58479" 
+                            allow="autoplay; fullscreen; picture-in-picture; clipboard-write" 
+                            title="Video Sample">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <a href="https://lightbox-digital.com/" target="_blank" class="see-more-btn">See More</a>
+        </div>
+    </div>
+</body>
+</html>
